@@ -44,6 +44,6 @@ see [How to setup mods](https://github.com/jacopen/udcp-minecraft/wiki/How-to-se
 このMODサーバーには、様々なMODがインストールされています。特に重要なのが、「科学MOD」と呼ばれるいくつかのMODです。BuildCraft、Industrial Craft 2、RailCraft、Thermal Expansionなどがそれに当たります。
 
 追加レシピによってもたらされる様々な工具や機械は、開拓の効率を大きく向上させます。
-資源を掘る→工具や機械を作る→それらを使ってさらに高速に掘る→さらに高性能な機会を作る→以下略
+資源を掘る→工具や機械を作る→それらを使ってさらに高速に掘る→さらに高性能な機械を作る→以下略
 
 のループを回していくことで、どんどん工業力を高めていくのがコツです。
