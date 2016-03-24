@@ -8,7 +8,7 @@ Map: [http://minecraft.udcp.info/modsv/#map_modsv/0/2/-612/335/64](http://minecr
 
 | MOD        | Version | 備考 |
 | ---------- | ------- | ---- |
-| BuildCraft |  |  |
+| BuildCraft |  | [レシピURL](http://minecraftbuildcraft.wikia.com/wiki/Minecraft_Buildcraft_Wiki) |
 | Additional Pipes |  |  |
 | CompactEngine |  |  |
 | LogisticsPipes |  |  |
@@ -20,7 +20,7 @@ Map: [http://minecraft.udcp.info/modsv/#map_modsv/0/2/-612/335/64](http://minecr
 | EnderIO |  |  |
 | EnderStorage |  |  |
 | Forestry for Minecraft |  |  |
-| Industrial Craft 2 Exp |  |  |
+| Industrial Craft 2 Exp |  | [レシピURL](http://wiki.industrial-craft.net/index.php?title=Recipes_and_Resources_(experimental)) |
 | LittleMaidMob |  |  |
 | ProjectRed |  |  |
 | OpenModularTurrets |  |  |
